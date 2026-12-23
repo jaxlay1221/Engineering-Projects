@@ -6,13 +6,13 @@ I have interests in the fields of Aerospace, energy production, and robotics
 
 # Thrust Test Stand 
 
-Description: This project gave me a low-cost method of performing thrust calculations on various drone motors. I set out to learn soldering, sensors, batteries, and data acquisition. I really enjoyed combining the hardware and software designs into one system that worked unanimously to produce an outcome. This is the first part of this project. I intend to use the knowledge gained by this project to develop a test stand that measures rocket thrust.
+Description: This project gave me a low-cost method of performing thrust calculations on drone motors. I set out to learn soldering, sensors, batteries, and data acquisition. I really enjoyed combining the hardware and software designs into one system that worked unanimously to produce an outcome. This is the first part of this project. I intend to use the knowledge gained by this project to develop a test stand that measures rocket thrust.
 
 ![Thrust stand](Thrust_test/Images/Thrust_Stand_Labeled.jpg)
 
-- **Result:** 822 ± 15 g peak thrust (A2212/1000KV, 10×4.5 prop, 3S)
-- **Tools:** Arduino Uno, HX711, Python (pySerial), Excel
-- **Highlights:** ESC throttle calibration, averaged sampling, 3-run repeatability
+**Result:** 822 ± 15 g peak thrust (A2212/1000KV, 10×4.5 prop, 3S)
+**Hardware/Software:** Arduino Uno, HX711, Python (pySerial), Excel, Arduino IDE, 3s Lipo, 1000KV Brushless DC Motor, 10x4.5 prop, 5kg load cell, Soldering kit, Jumper Wires
+**Highlights:** ESC throttle calibration, averaged sampling, 3-run repeatability
 
 [View project →](Thrust_test/)
 
