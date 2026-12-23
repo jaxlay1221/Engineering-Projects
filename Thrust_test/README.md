@@ -12,7 +12,7 @@ A low-cost static thrust stand for measuring brushless motor and propeller perfo
 
 This falls within the 700–885 g range sellers commonly list for A2212/1000KV motors with 10×4.5 props on 3S.
 
-![Thrust vs throttle](results/thrust_curve.png)
+![Thrust vs throttle](Results/thrust_curve.png)
 
 ## How It Works
 
