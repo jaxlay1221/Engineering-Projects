@@ -1,8 +1,15 @@
 # Engineering Projects
 
 Code from my personal projects involving imbedded devices, C++, and Python
-I am a first-year Mechanical Engineering student with a Minor in Computer Science at Quincy University
+I am a first-year Electrical Engineering student with a Minor in Computer Science at Quincy University
 I have interests in the fields of Aerospace, energy production, and robotics
+
+# Thrust Test Stand 
+
+Description: This project gave me a low-cost method of performing thrust calculations on various drone motors. I set out to learn soldering, sensors, batteries, and data acquisition. I really enjoyed combining the hardware and software designs into one system that worked unanimously to produce an outcome. This is the first part of this project. I intend to use the knowledge gained by this project to develop a test stand that measures rocket thrust.
+
+**Hardware** 
+
 
 # Arduino Analog Joystick Pong
 
