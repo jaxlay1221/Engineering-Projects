@@ -1,12 +1,12 @@
 # Engineering Projects
 
-Code from my personal projects involving imbedded devices, C++, and Python
+Code from my personal projects involving embedded devices, C++, and Python
 I am a first-year Electrical Engineering student with a Minor in Computer Science at Quincy University
 I have interests in the fields of Aerospace, energy production, and robotics
 
 # Thrust Test Stand 
 
-Description: This project gave me a low-cost method of performing thrust calculations on drone motors. I set out to learn soldering, sensors, batteries, and data acquisition. I really enjoyed combining the hardware and software designs into one system that worked unanimously to produce an outcome. This is the first part of this project. I intend to use the knowledge gained by this project to develop a test stand that measures rocket thrust.
+Description: This project gave me a low-cost method of performing thrust calculations on drone motors. I set out to learn soldering, sensors, batteries, and data acquisition. I really enjoyed combining the hardware and software designs into one system that worked together to produce an outcome. This is the first part of this project. I intend to use the knowledge gained by this project to develop a test stand that measures rocket thrust.
 
 ![Thrust stand](Thrust_test/Images/Thrust_Stand_Labeled.jpg)
 
@@ -27,7 +27,7 @@ Features:
 - Calibrates the center at the beginning of each run
 - Creates a dead zone to avoid stick drift
 - increases/decreases paddle speed based on joystick readings
-- balls angle and speed varies by where the paddle hits it and how many times
+- ball's angle and speed varies by where the paddle hits it and how many times
 - Keeps track of score and misses 
 
 **Hardware:** Arduino UNO, analog joystick module (Y axis on A1, button on pin 7)
@@ -44,7 +44,7 @@ Description: This is a worked example from the book _AI Crash Course_ by Hadelin
 
 # Interactive Reaction Tester for Engineering Day Demonstration
 
-Description: I was tasked with making a presentation for our robotics and automation research lab for incoming students interested in engineering. I used this sketch to test the student's reaction time to an LED turning on. I used the internal clock of the Arduino to assign a random time before signaligh the LED to HIGH and then read the time it was on before receiving the input from a button. 
+Description: I was tasked with making a presentation for our robotics and automation research lab for incoming students interested in engineering. I used this sketch to test the students' reaction time to an LED turning on. I used the internal clock of the Arduino to assign a random time before signaling the LED to HIGH and then read the time it was on before receiving the input from a button. 
 
 **Hardware:** Arduino UNO, LED, Buttons
 
