@@ -68,13 +68,13 @@ load-cell-thrust-stand/
 
 ## What I Learned
 
-- **ESC calibration** In the initial trials I noticed a flat line at the 1800 ms level at about 707 g of thrust. The ESC was hitting full pwoer too early and following the recalibration the ESC continued a consistant step-up up trend until the max throttle at 2000 ms.
+- **ESC calibration** In the initial trials I noticed a flat line at the 1800 µs level at about 707 g of thrust. The ESC was hitting full pwoer too early and following the recalibration the ESC continued a consistant step-up up trend until the max throttle at 2000 ms.
 - **Averaging beats single samples.** In my first program I had written it in a way so that the serial monitor logged only the last reading of the load cell before it stepped up the throttle. Recognizing that this could be a cause of error I changed it so that it would average the last two seconds of reading at each phase. This change cut the run-to-run throttle spread too about 1%.
 - **Voltage effects on thrust.** I wanted to run the three trials back-to-back to see the effects that voltage drop had on the thrust readings. I had the hypothesis that thrust would decrease as voltage decreased, and this was backed by the readings of peak thrust in AVG1 > AVG2 > AVG3. This was to simulate how continuous use of a drone may affect its performance as time continues. 
 
 ## Full Write-Up
 
-See [`docs/`](docs/) for the full report: method, calibration, results, and error analysis.
+See [`Docs/`](docs/) for the full report: method, calibration, results, and error analysis.
 
 ---
 *Built by Jaxon · Dec 2026*
