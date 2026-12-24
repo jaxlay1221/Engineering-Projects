@@ -11,12 +11,12 @@ Description: This project gave me a low-cost method of performing thrust calcula
 ![Thrust stand](Thrust_test/Images/Thrust_Stand_Labeled.jpg)
 
 **Result:** 822 ± 15 g peak thrust (A2212/1000KV, 10×4.5 prop, 3S)
+
 **Hardware/Software:** Arduino Uno, HX711, Python (pySerial), Excel, Arduino IDE, 3s Lipo, 1000KV Brushless DC Motor, 10x4.5 prop, 5kg load cell, Soldering kit, Jumper Wires
+
 **Highlights:** ESC throttle calibration, averaged sampling, 3-run repeatability
 
 [View project →](Thrust_test/)
-
-</details>
 
 
 # Arduino Analog Joystick Pong
