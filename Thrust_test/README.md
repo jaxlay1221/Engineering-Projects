@@ -78,9 +78,9 @@ See [`Docs/`](Docs/Thrust_Writeup) for the full report: method, calibration, res
 
 ## Build Photos
 
-!['Images/'](Images/Solder2.jpg)
-!['Images/'](Images/Arduino_Connection.jpg) 
-!['Images/'](Images/Sensor.jpg)
+!['Images/'](Images/Solder2.jpeg)
+!['Images/'](Images/Arduino_Connection.jpeg) 
+!['Images/'](Images/Sensor.jpeg)
 
 ---
 *Built by Jaxon · Dec 2026*
