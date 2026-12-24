@@ -74,11 +74,13 @@ load-cell-thrust-stand/
 
 ## Full Write-Up
 
-See [`Docs/`](Docs/) for the full report: method, calibration, results, and error analysis.
+See [`Docs/`](Docs/Thrust_Writeup) for the full report: method, calibration, results, and error analysis.
 
 ## Build Photos
 
-(Images/Solder2.jpg) (Images/Arduino_Connection.jpg) (Images/Sensor.jpg)
+!['Images/'](Images/Solder2.jpg)
+!['Images/'](Images/Arduino_Connection.jpg) 
+!['Images/'](Images/Sensor.jpg)
 
 ---
 *Built by Jaxon · Dec 2026*
