@@ -62,7 +62,7 @@ Features:
 
 **Requires:** Python 3 (Tkinter is included)
 
-**To run:** `python task_tracker.py`
+**To run:** `python Task_Tracker.py`
 
 ## Contact
 
