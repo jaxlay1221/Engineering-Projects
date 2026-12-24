@@ -29,7 +29,7 @@ This falls within the 700–885 g range sellers commonly list for A2212/1000KV m
 | Propeller | 10 × 4.5, ABS plastic |
 | ESC | 30 A, throttle-calibrated to 1000–2000 µs |
 | Battery | 3S LiPo, 11.1 V, 2200 mAh, 40C, XT60 |
-| Load cell | Bar-type strain gauge, _[5] kg capacity_ |
+| Load cell | Bar-type strain gauge, 5 kg capacity_ |
 | Amplifier | HX711, 24-bit, ~10 Hz |
 | Controller | Arduino Uno |
 | Frame | 2×6 lumber base, wooden motor arm, clamped to table overhang |
@@ -54,7 +54,7 @@ load-cell-thrust-stand/
 4. **Close the Arduino Serial Monitor**, then run:
    ```bash
    pip install pyserial
-   python log_thrust.py
+   python log_thrust.py (change COM3 to fit your port)
    ```
 5. Enter a trial name following the 8 second delay to tare the scale, press Enter to start, and press **Ctrl+C at any time to kill the motor**.
 
@@ -70,11 +70,15 @@ load-cell-thrust-stand/
 
 - **ESC calibration** In the initial trials I noticed a flat line at the 1800 µs level at about 707 g of thrust. The ESC was hitting full pwoer too early and following the recalibration the ESC continued a consistant step-up up trend until the max throttle at 2000 ms.
 - **Averaging beats single samples.** In my first program I had written it in a way so that the serial monitor logged only the last reading of the load cell before it stepped up the throttle. Recognizing that this could be a cause of error I changed it so that it would average the last two seconds of reading at each phase. This change cut the run-to-run throttle spread too about 1%.
-- **Voltage effects on thrust.** I wanted to run the three trials back-to-back to see the effects that voltage drop had on the thrust readings. I had the hypothesis that thrust would decrease as voltage decreased, and this was backed by the readings of peak thrust in AVG1 > AVG2 > AVG3. This was to simulate how continuous use of a drone may affect its performance as time continues. 
+- **Voltage effects on thrust.** I wanted to run the three trials back-to-back to see the effects that voltage drop had on the thrust readings. I had the hypothesis that thrust would decrease as voltage decreased, and this was backed by the readings of peak thrust in AVG1 > AVG2 > AVG3. This was to simulate how continuous use of a drone may affect its performance as time continues.
 
 ## Full Write-Up
 
-See [`Docs/`](docs/) for the full report: method, calibration, results, and error analysis.
+See [`Docs/`](Docs/) for the full report: method, calibration, results, and error analysis.
+
+## Build Photos
+
+(Images/Solder2.jpg) (Images/Arduino_Connection.jpg) (Images/Sensor.jpg)
 
 ---
 *Built by Jaxon · Dec 2026*
