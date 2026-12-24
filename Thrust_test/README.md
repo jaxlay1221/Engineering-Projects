@@ -49,7 +49,7 @@ load-cell-thrust-stand/
 ## How to Run It
 
 1. **Calibrate the load cell** with known weights hung at the motor axis, divide the reading by the known weight to get the calibration number. It is recommended to do this with multiple items and take an average. Then set the factor in scale.set_scale()
-2. **Calibrate the ESC** (prop off): send 2000 µs while batter is unplugged, connect the battery, wait for the beeps, then send 1000 µs.
+2. **Calibrate the ESC** (prop off): send 2000 µs while battery is unplugged, connect the battery, wait for the beeps, then send 1000 µs.
 3. **Upload** `Thrust_test.ino` to the Uno.
 4. **Close the Arduino Serial Monitor**, then run:
    ```bash
@@ -68,19 +68,21 @@ load-cell-thrust-stand/
 
 ## What I Learned
 
-- **ESC calibration** In the initial trials I noticed a flat line at the 1800 µs level at about 707 g of thrust. The ESC was hitting full pwoer too early and following the recalibration the ESC continued a consistant step-up up trend until the max throttle at 2000 ms.
-- **Averaging beats single samples.** In my first program I had written it in a way so that the serial monitor logged only the last reading of the load cell before it stepped up the throttle. Recognizing that this could be a cause of error I changed it so that it would average the last two seconds of reading at each phase. This change cut the run-to-run throttle spread too about 1%.
+- **ESC calibration** In the initial trials I noticed a flat line at the 1800 µs level at about 707 g of thrust. The ESC was hitting full power too early and following the recalibration the ESC continued a consistent step-up up trend until the max throttle at 2000 µs.
+- **Averaging beats single samples.** In my first program I had written it in a way so that the serial monitor logged only the last reading of the load cell before it stepped up the throttle. Recognizing that this could be a cause of error I changed it so that it would average the last two seconds of reading at each phase. This change cut the run-to-run throttle spread to about 1% at low throttle.
 - **Voltage effects on thrust.** I wanted to run the three trials back-to-back to see the effects that voltage drop had on the thrust readings. I had the hypothesis that thrust would decrease as voltage decreased, and this was backed by the readings of peak thrust in AVG1 > AVG2 > AVG3. This was to simulate how continuous use of a drone may affect its performance as time continues.
 
 ## Full Write-Up
 
-See [`Docs/`](Docs/Thrust_Writeup) for the full report: method, calibration, results, and error analysis.
+See [`Docs/`](Docs/Thrust_Writeup.pdf) for the full report: method, calibration, results, and error analysis.
 
 ## Build Photos
 
-!['Images/'](Images/Solder2.jpeg)
-!['Images/'](Images/Arduino_Connection.jpeg) 
-!['Images/'](Images/Sensor.jpeg)
+<p>
+  <img src="Images/Solder1.jpeg" width="32%">
+  <img src="Images/Solder2.jpeg" width="32%">
+  <img src="Images/Sensor.jpeg" width="32%">
+</p>
 
 ---
 *Built by Jaxon · Dec 2026*
